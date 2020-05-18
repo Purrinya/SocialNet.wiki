@@ -1,5 +1,7 @@
 # BUGS
 
+Recording bugs, update soon
+
 # PROGRESS
 
 1. (done) Create index.php
